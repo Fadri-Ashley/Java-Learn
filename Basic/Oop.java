@@ -1,18 +1,16 @@
 package Basic;
 
 class Second {
-    int x = 67;
-    String name = "Fadri Asliarga";
+    public void myMethod() {
+        System.out.println("Hello world from class method");
+    }
 }
 
 public class Oop {
 
     public static void main(String[] args) {
         Second myObj = new Second();
-        System.out.println(myObj.x);
-        System.out.println(myObj.name);
-        myObj.name = "John Smith";
-        System.out.println(myObj.name);
+        myObj.myMethod();
 
     }
 }
