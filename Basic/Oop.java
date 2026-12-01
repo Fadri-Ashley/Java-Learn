@@ -1,26 +1,17 @@
 package Basic;
 
 class Second {
-    void instanceMethod() {
-        System.out.println("This is instance method");
-    }
+    int number;
 
-    public void publicMethod() {
-        System.out.println("This is public method");
-    }
-
-    static void staticMethod() {
-        System.out.println("This is static method");
+    public Second(int number) {
+        this.number = number;
     }
 }
 
 public class Oop {
 
     public static void main(String[] args) {
-        Second myObj = new Second();
-        myObj.instanceMethod();
-        myObj.publicMethod();
-        Second.staticMethod();
-
+        Second myObj = new Second(67);
+        System.out.println(myObj.number);
     }
 }
