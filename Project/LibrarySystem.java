@@ -1,4 +1,5 @@
 package Project;
+import java.util.ArrayList;
 
 class Testo {
     String name;
@@ -14,9 +15,10 @@ class Testo {
 }
 
 class Book {
-    String id;
+    String code;
     String title;
     String writer;
+    int year;
     boolean isAvailable;
 
     public Book(String title, String writer) {
@@ -27,16 +29,23 @@ class Book {
 }
 
 class Member {
-    String memberId;
+    String id;
     String name;
-    String address;
+    String contact;
 
 }
 
 class LibrarySystem {
     public static void main(String[] args) {
-        Testo obj1 = new Testo("Fadri");
 
-        obj1.greeting();
+        ArrayList<Book> books = new ArrayList<>();
+
+        Book book1 = new Book("The Pale Blue Dot", "Carl Sagan");
+        Book book2 = new Book("Atomic Habits", "James Clear");
+
+        books.add(book1);
+        books.add(book2);
+
+        System.out.println(books.get(0));
     }
 }
